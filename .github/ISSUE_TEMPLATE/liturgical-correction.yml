@@ -1,0 +1,65 @@
+name: Liturgical correction
+description: Report an incorrect feast, rank, colour, date, rubric, or text — with the citation that proves it.
+title: "[correction]: "
+labels: ["type: correction", "area: data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep Introibo accurate. A correction is only actionable with **evidence** —
+        the printed source that establishes the correct value. Please fill in the citation field; issues
+        without a source cannot be verified or merged.
+  - type: input
+    id: date
+    attributes:
+      label: Date / observance affected
+      description: The civil date, or the observance identifier (e.g. `roman:sanctorale:matthias`).
+      placeholder: "2026-02-24  (or  roman:sanctorale:matthias)"
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: Edition(s) affected
+      description: Which rubric edition / rules-family does this concern?
+      placeholder: "1962 (Rubricae 1960); also 1954 Divino Afflatu"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What Introibo currently outputs
+      description: Copy the relevant output (feast, rank/class, colour, commemorations, season…).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should be
+      description: The correct value.
+    validations:
+      required: true
+  - type: textarea
+    id: citation
+    attributes:
+      label: Citation (required)
+      description: >
+        The authoritative printed source that establishes the correct value — edition, and the rubric §,
+        page, or decree. This is what lets us verify and record the correction.
+      placeholder: "Missale Romanum (1962), Rubricae Generales n. 91; and the General Rubrics on the bissextile day (24 Feb 'bis')."
+    validations:
+      required: true
+  - type: textarea
+    id: oracle
+    attributes:
+      label: Independent corroboration (optional)
+      description: Any independent ordo/engine that agrees (e.g. a printed diocesan ordo, missalemeum, Divinum Officium).
+    validations:
+      required: false
+  - type: checkboxes
+    id: affirm
+    attributes:
+      label: Provenance
+      options:
+        - label: The citation above is from a source I may lawfully reference, and I have not pasted text from a copyright-restricted edition.
+          required: true
