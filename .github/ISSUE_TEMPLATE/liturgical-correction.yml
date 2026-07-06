@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping keep Introibo accurate. A correction is only actionable with **evidence** —
+        Thank you for helping keep Directorium accurate. A correction is only actionable with **evidence** —
         the printed source that establishes the correct value. Please fill in the citation field; issues
         without a source cannot be verified or merged.
   - type: input
@@ -28,7 +28,7 @@ body:
   - type: textarea
     id: observed
     attributes:
-      label: What Introibo currently outputs
+      label: What Directorium currently outputs
       description: Copy the relevant output (feast, rank/class, colour, commemorations, season…).
     validations:
       required: true

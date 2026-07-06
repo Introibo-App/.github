@@ -1,7 +1,7 @@
-# Contributing to Introibo
+# Contributing to Directorium
 
 Thank you for helping build an accurate, authoritative, open resource for the traditional liturgy. These
-guidelines apply to every repository in the [Introibo-App](https://github.com/Introibo-App) organization.
+guidelines apply to every repository in the [Directorium-App](https://github.com/Introibo-App-App) organization.
 
 ## Two things every contribution affirms
 
@@ -20,7 +20,7 @@ have the right to submit it) under the project's licence. Commits without a sign
 
 ### 2. Clean-room & provenance attestation
 
-Introibo is a **clean-room** project. Signing off also attests that your contribution:
+Directorium is a **clean-room** project. Signing off also attests that your contribution:
 
 - was written from **published rubrics and liturgical fact**, or your own work — **not** ported, copied, or
   machine-translated from another calendar/liturgy engine's source code;
@@ -35,7 +35,7 @@ If you are unsure whether a source is safe to transcribe, ask in an issue first.
 
 ## Workflow
 
-Introibo repos follow a two-branch model:
+Directorium repos follow a two-branch model:
 
 - **`develop`** — the default, integration branch. Work happens here.
 - **`main`** — release branch, protected: pull request + passing checks + signed commits, no force-push.
