@@ -12,10 +12,10 @@ its sources, and rich in options: multiple rubric editions, regional and religio
 
 | Repo | What it is | Licence |
 |------|------------|---------|
-| [**Core**](https://github.com/Introibo-App/Core) | The clean-room PHP engine: computes the calendar, resolves each day, and generates the corpus. | AGPL-3.0-or-later |
-| [**Api**](https://github.com/Introibo-App/Api) | The cache-first `/v1` HTTP service over the engine. | AGPL-3.0-or-later |
-| [**Site**](https://github.com/Introibo-App/Site) | The directorium.app website and admin. | AGPL-3.0-or-later |
-| [**Ordo**](https://github.com/Introibo-App/Ordo) | The WordPress plugin (bundles Core). | GPL-2.0-or-later |
+| [**Core**](https://github.com/DirectoriumApp/Core) | The clean-room PHP engine: computes the calendar, resolves each day, and generates the corpus. | AGPL-3.0-or-later |
+| [**Api**](https://github.com/DirectoriumApp/Api) | The cache-first `/v1` HTTP service over the engine. | AGPL-3.0-or-later |
+| [**Site**](https://github.com/DirectoriumApp/Site) | The directorium.app website and admin. | AGPL-3.0-or-later |
+| [**Ordo**](https://github.com/DirectoriumApp/Ordo) | The WordPress plugin (bundles Core). | GPL-2.0-or-later |
 
 The compiled calendar **dataset** is released under **CC0** — free for anyone to use.
 
@@ -30,7 +30,7 @@ The compiled calendar **dataset** is released under **CC0** — free for anyone 
 
 ## Contributing
 
-See [CONTRIBUTING](https://github.com/Introibo-App/.github/blob/main/CONTRIBUTING.md). Contributions are
+See [CONTRIBUTING](https://github.com/DirectoriumApp/.github/blob/main/CONTRIBUTING.md). Contributions are
 accepted under the **Developer Certificate of Origin** (sign off with `git commit -s`) and a
 **clean-room / provenance attestation**. Corrections to liturgical data are especially welcome — please
 include the printed citation that supports the fix.

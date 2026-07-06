@@ -1,7 +1,7 @@
 # Contributing to Directorium
 
 Thank you for helping build an accurate, authoritative, open resource for the traditional liturgy. These
-guidelines apply to every repository in the [Directorium](https://github.com/Introibo-App) organization.
+guidelines apply to every repository in the [Directorium](https://github.com/DirectoriumApp) organization.
 
 ## Two things every contribution affirms
 
