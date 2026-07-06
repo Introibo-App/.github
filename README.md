@@ -1,6 +1,6 @@
 # `.github`
 
-Organization-wide **community health files** for [Directorium](https://github.com/Introibo-App). GitHub
+Organization-wide **community health files** for [Directorium](https://github.com/DirectoriumApp). GitHub
 uses these as the defaults for every repository in the org that doesn't provide its own:
 
 - [`profile/README.md`](profile/README.md) — the organization profile page
