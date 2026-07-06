@@ -5,7 +5,7 @@
 Please report security vulnerabilities **privately** — do not open a public issue for a security problem.
 
 Use GitHub's **private vulnerability reporting** on the affected repository
-(*Security → Report a vulnerability*), or email **security@introibo.org**.
+(*Security → Report a vulnerability*), or email **security@directorium.org**.
 
 Please include:
 
@@ -19,7 +19,7 @@ will keep you informed of progress and will credit you in the advisory unless yo
 
 ## Supported versions
 
-Introibo is pre-1.0. Security fixes are applied to the latest released minor version of each repository.
+Directorium is pre-1.0. Security fixes are applied to the latest released minor version of each repository.
 Once 1.0 ships, this policy will name the specific supported version ranges.
 
 ## Scope
@@ -30,4 +30,4 @@ the WordPress plugin (`Ordo`). The engine (`Core`) is a pure computation library
 
 ## Non-security contact
 
-For conduct reports or other confidential matters, the same **security@introibo.org** address may be used.
+For conduct reports or other confidential matters, the same **security@directorium.org** address may be used.

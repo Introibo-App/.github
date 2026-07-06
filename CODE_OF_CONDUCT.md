@@ -2,7 +2,7 @@
 
 ## Our commitment
 
-Introibo is a project about the sacred liturgy, built by people of varied backgrounds and convictions. We
+Directorium is a project about the sacred liturgy, built by people of varied backgrounds and convictions. We
 are committed to making participation a respectful and harassment-free experience for everyone, regardless
 of background, and to conducting ourselves with the charity and seriousness the subject deserves.
 
